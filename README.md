@@ -22,7 +22,7 @@
 
 ## Sobre mim
 
-Estudante de Sistemas de Informação na UFU com foco em desenvolvimento back-end. Também estou explorando o front-end, para entender as aplicações de ponta a ponta, da interface ao banco de dados. Também dou aulas de programação para iniciantes na Techers. Busco uma oportunidade de estágio na área de desenvolvimento.
+Estudante de Sistemas de Informação na UFU com foco em desenvolvimento back-end. Também estou explorando o front-end, para entender as aplicações de ponta a ponta, da interface ao banco de dados. Busco uma oportunidade de estágio na área de desenvolvimento.
 
 Atualmente explorando:
 
